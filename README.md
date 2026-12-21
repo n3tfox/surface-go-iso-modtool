@@ -28,6 +28,8 @@ Temporary files are created next to the output image, so that filesystem
 needs room for roughly twice the ISO size during the build.
 
 ```sh
+git clone https://github.com/n3tfox/surface-go-iso-modtool
+cd surface-go-iso-modtool
 python3 -m venv .venv
 .venv/bin/pip install .
 .venv/bin/surface-go-iso-modtool Fedora-KDE-Live.iso
