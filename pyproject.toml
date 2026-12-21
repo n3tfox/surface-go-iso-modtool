@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "surface-go-iso-modtool"
+version = "0.1.0"
+description = "Rebuild live Linux ISOs as raw USB images that boot on a Surface Go"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pycdlib>=1.14"]
+
+[project.scripts]
+surface-go-iso-modtool = "surface_go_iso_modtool.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
